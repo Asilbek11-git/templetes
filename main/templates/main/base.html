@@ -1,0 +1,41 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block sarlavha %}Kutubxona{% endblock %}</title>
+    <link rel="stylesheet" href="{% static 'main/style.css' %}">
+</head>
+<body>
+
+    <nav>
+        {# ← NAVBARNI TO'LDIRING: #}
+        <a href="#">Bosh sahifa</a>
+        <a href="{% url 'kitoblar'%}">Kitoblar</a>
+        <a href="{% url 'filtrlar'%}">Filtr</a>
+        <a href="{% url 'homee'%}">Home</a>                             
+        <a href="{% url 'salom'%}">salom sahifasi</a>
+        <a href="{% url 'muallif'%}">muallif</a>
+        <a href="{% url 'bosh_sahifa' %}">Bosh sahifa</a>         
+        <a href="{% url 'haqida' %}">Haqida</a>
+    </nav>
+
+    <main>
+        {% block kontent %}
+        <h1>Xush kelibsiz</h1>
+        <p>bu bosh sahifa</p>
+        {% endblock %}
+    </main>
+
+    <footer>
+        &copy; 2026 Kutubxona Djangoni organmoqdamiz
+    </footer>
+
+</body>
+</html>
+
+
+
+
+

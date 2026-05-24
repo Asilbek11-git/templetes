@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<h2>Muallif: {{ muallif.ism_familiya }}</h2>
+
+<h3>Kitoblari ro'yxati:</h3>
+<ul>
+    {% for kitob in muallif.kitoblari.all %}
+        <li>{{ kitob.nom }}</li>
+    {% empty %}
+        <li>Bu muallifning kitoblari mavjud emas.</li>
+    {% endfor %}
+</ul>
+</body>
+</html>

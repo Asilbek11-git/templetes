@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<h2>Kitob nomi: {{ kitob.nom }}</h2>
+<p>Narxi: {{ kitob.narx }} so'm</p>
+
+<hr>
+<p>Muallif: 
+    <a href="{% url 'muallif_detail' kitob.muallif.id %}">
+        {{ kitob.muallif.ism_familiya }}
+    </a>
+</p>
+<p>
+    <a href="{% url 'bosh_sahifa' %}">Orqaga</a>
+</p>
+</body>
+</html>

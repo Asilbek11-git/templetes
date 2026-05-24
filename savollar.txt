@@ -1,0 +1,103 @@
+================================================================
+  IT SHAHARCHA  —  Django darslari  —  64-dars
+  UY VAZIFASI: NAZARIY SAVOLLAR
+  (Templates va render())
+================================================================
+
+Talaba F.I.O: olimjonov Asilbek 
+Guruh:        ___________14:00____________________
+Sana:         _____________2026.05.23__________________
+
+
+KO'RSATMA:
+Quyidagi savollarga shu faylda javob bering. Har bir savolning
+ostidagi "JAVOB:" qatoriga o'z so'zlaringiz bilan, qisqa (2-3
+jumla) yozing. Internetdan ko'chirib olmang.
+
+
+----------------------------------------------------------------
+SAVOL 1.
+Template (shablon) nima va Django'da u nima uchun kerak?
+O'z so'zlaringiz bilan tushuntiring.
+
+JAVOB:
+agar Template bolmasa foydalanuvchiga oddiy text qaytadi 
+yani uni chiroyli qilib beradi
+
+----------------------------------------------------------------
+SAVOL 2.
+render() funksiyasi nima qiladi? U qanday 3 ta ishni bajaradi?
+
+JAVOB:
+HTML faylni topadi
+Uni oqiydi
+bravzerga chiqaradi
+
+
+----------------------------------------------------------------
+SAVOL 3.
+Context nima? View'dan template'ga ma'lumot qanday uzatiladi?
+
+JAVOB:
+Context-backentddan HTML ga yuboriladigan malumotlar
+
+
+
+----------------------------------------------------------------
+SAVOL 4.
+{{ }} va {% %} o'rtasidagi farq nima? Har biriga misol keltiring.
+
+JAVOB:
+{{ }} context malumotlarini chiqaradi
+{% %} template ichidagi buyruqlarni yozish uchun
+
+
+----------------------------------------------------------------
+SAVOL 5.
+Nima uchun template fayllarni books/templates/books/ ko'rinishida
+(ikki marta app nomi bilan) joylashtiramiz?
+
+JAVOB:
+chunki tushunarli bolishi uchun agar books ikkta yozilgan bolsa siz sorov jonatsangiz
+dastur chalkashib qoladi va hato qaytadi
+
+
+----------------------------------------------------------------
+SAVOL 6.
+{% extends %} va {% include %} o'rtasidagi farq nima?
+Har biri qachon ishlatiladi?
+
+JAVOB:
+{% extends %}  meros oladi boshqa templetedan
+{% include %} boshqa template faylini qoshish uchun ishlatiladi
+
+
+
+----------------------------------------------------------------
+SAVOL 7.
+Quyidagi kod template'da nima qaytaradi va nima uchun?
+
+    {{ kitob.muallif.ism_familiya }}
+
+JAVOB:
+muallifni ism familiyasi qaytadi
+
+
+----------------------------------------------------------------
+SAVOL 8.
+Filter nima? Quyidagi filtrlar nima qiladi:
+  |upper, |length, |default, |date
+
+JAVOB:
+upper matinni katta harf qiladi
+length uzunligini hissoblaydi
+date sanasini
+default default qiymat beradi
+
+filter malumotni ozgartirib beradi
+
+
+
+================================================================
+                         ✓ TUGADI
+================================================================
